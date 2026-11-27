@@ -4,7 +4,6 @@
 
 rm(list = ls())
 
-setwd("C:/Users/miche/Documents/Uni/Empirical_methods/PS 3 & 4/Cleaning")
 
 library(tidyverse)
 library(modelsummary)
@@ -27,11 +26,11 @@ library(janitor)
 
 # 0.----------------------------------------------------------------------------
 # Import data
-df_Survey_I <- read_excel("Voices_Expert_Prolific_12 July 2023_18.56.xlsx")
+df_Survey_I <- read_excel("data/raw_data/Voices_Expert_Prolific_12 July 2023_18.56.xlsx")
 
-df_Survey_NonI <- read_excel("Voices_Expert_NoInstitution_Prolific_20 September 2024_10.51.xlsx ")
+df_Survey_NonI <- read_excel("data/raw_data/Voices_Expert_NoInstitution_Prolific_20 September 2024_10.51.xlsx ")
 
-df_Survey_Baseline <- read.csv("Voices_Expert_Baseline_Prolific_1 July 2023.csv")
+df_Survey_Baseline <- read.csv("data/raw_data/Voices_Expert_Baseline_Prolific_1 July 2023.csv")
 
 # Clean Baseline ###############################################################
 
@@ -200,16 +199,16 @@ df_Survey_NonI <- df_Survey_NonI %>%
     "Golderberg" = "Goldberg"))
 
 # Clean data on all experts ----------------------------------------------------
-df_expert_1 <- read_excel("q1.xlsx")
-df_expert_2 <- read_excel("q2.xlsx")
-df_expert_3 <- read_excel("q3.xlsx")
-df_expert_4 <- read_excel("q4.xlsx")
-df_expert_5 <- read_excel("q5.xlsx")
-df_expert_6 <- read_excel("q6.xlsx")
-df_expert_7 <- read_excel("q7.xlsx")
-df_expert_8 <- read_excel("q8.xlsx")
-df_expert_9 <- read_excel("q9.xlsx")
-df_expert_10 <- read_excel("q10.xlsx")
+df_expert_1 <- read_excel("data/raw_data/q1.xlsx")
+df_expert_2 <- read_excel("data/raw_data/q2.xlsx")
+df_expert_3 <- read_excel("data/raw_data/q3.xlsx")
+df_expert_4 <- read_excel("data/raw_data/q4.xlsx")
+df_expert_5 <- read_excel("data/raw_data/q5.xlsx")
+df_expert_6 <- read_excel("data/raw_data/q6.xlsx")
+df_expert_7 <- read_excel("data/raw_data/q7.xlsx")
+df_expert_8 <- read_excel("data/raw_data/q8.xlsx")
+df_expert_9 <- read_excel("data/raw_data/q9.xlsx")
+df_expert_10 <- read_excel("data/raw_data/q10.xlsx")
 
 # Cleaning for Question 1
 # Select Name of Expert, Response, Confidence
@@ -438,15 +437,15 @@ df_Survey_NonI_Experts <- df_Survey_NonI %>%
 
 # Export df---------------------------------------------------------------------
 # Baseline:
-write.csv(df_Survey_Baseline, "Cleaned Data/df_Baseline_raw.csv", row.names = FALSE)
+write.csv(df_Survey_Baseline, "data/clean_data/df_Baseline_raw.csv", row.names = FALSE)
 
 # Institutions
-write.csv(df_Survey_I_Experts, "Cleaned Data/df_Institutions_raw.csv", row.names = FALSE)
+write.csv(df_Survey_I_Experts, "data/clean_data/df_Institutions_raw.csv", row.names = FALSE)
 
 # Non Institutions
-write.csv(df_Survey_NonI_Experts, "Cleaned Data/df_Non_Institutions_raw.csv", row.names = FALSE)
+write.csv(df_Survey_NonI_Experts, "data/clean_data/df_Non_Institutions_raw.csv", row.names = FALSE)
 
 # Experts
-write.csv(df_expert, "Cleaned Data/df_Experts_raw.csv", row.names = FALSE)
+write.csv(df_expert, "data/clean_data/df_Experts_raw.csv", row.names = FALSE)
 
 
