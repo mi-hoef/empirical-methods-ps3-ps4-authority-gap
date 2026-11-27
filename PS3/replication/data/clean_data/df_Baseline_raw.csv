@@ -1,0 +1,1001 @@
+"ID","Age","Gender","Ethnicity","Education","EconKnowl","Politics","Question","Response","Response Num","Expert","FemaleExpert"
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q1","Strongly disagree",-2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q2","Agree",1,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q3","Strongly agree",2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q4","Strongly disagree",-2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q5","Strongly disagree",-2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q6","Strongly agree",2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q7","Strongly disagree",-2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q8","No opinion",NA,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q9","Strongly agree",2,NA,NA
+1,"25-34 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",3,"Independent","Q10","Strongly agree",2,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q1","Agree",1,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q2","Agree",1,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q3","Strongly agree",2,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q4","Uncertain",0,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q5","Uncertain",0,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q6","Agree",1,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q7","Uncertain",0,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q8","Uncertain",0,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q9","Agree",1,NA,NA
+2,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Independent","Q10","Disagree",-1,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q1","Uncertain",0,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q2","Disagree",-1,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q3","Strongly agree",2,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q4","Disagree",-1,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q5","Strongly agree",2,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q6","Strongly agree",2,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q7","Disagree",-1,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q8","Strongly agree",2,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q9","Strongly agree",2,NA,NA
+3,"55-64 years old","Female","White or Caucasian","Associates or technical degree",2,"Independent","Q10","Strongly agree",2,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q1","Agree",1,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q2","Strongly agree",2,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q3","No opinion",NA,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q4","Strongly disagree",-2,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q5","Strongly agree",2,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q6","Agree",1,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q7","Uncertain",0,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q8","Agree",1,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q9","No opinion",NA,NA,NA
+4,"25-34 years old","Non-binary / third gender","White or Caucasian,Other","Associates or technical degree",3,"Democrat","Q10","Strongly disagree",-2,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q1","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q2","Agree",1,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q3","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q4","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q5","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q6","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q7","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q8","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q9","Uncertain",0,NA,NA
+5,"25-34 years old","Male","Other","Bachelor’s degree",4,"Independent","Q10","Agree",1,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q1","Uncertain",0,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q2","Agree",1,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q3","Uncertain",0,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q4","Disagree",-1,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q5","Agree",1,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q6","Agree",1,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q7","Uncertain",0,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q8","Agree",1,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q9","Uncertain",0,NA,NA
+6,"25-34 years old","Female","Asian","Some college, but no degree",2,"Democrat","Q10","Agree",1,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q1","Agree",1,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q2","Uncertain",0,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q3","Strongly agree",2,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q4","Strongly disagree",-2,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q5","Strongly agree",2,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q6","Strongly agree",2,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q7","Uncertain",0,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q8","Uncertain",0,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q9","Uncertain",0,NA,NA
+7,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q10","Agree",1,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q1","Agree",1,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q2","Strongly agree",2,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q3","Strongly agree",2,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q4","Uncertain",0,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q5","Strongly agree",2,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q6","Agree",1,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q7","Strongly agree",2,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q8","Disagree",-1,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q9","Agree",1,NA,NA
+8,"25-34 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q10","Agree",1,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q1","Uncertain",0,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q2","Strongly agree",2,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q3","Disagree",-1,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q4","Disagree",-1,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q5","Strongly agree",2,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q6","Strongly agree",2,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q7","Uncertain",0,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q8","Agree",1,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q9","Agree",1,NA,NA
+9,"25-34 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",2,"Democrat","Q10","Strongly agree",2,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q1","Agree",1,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q2","Uncertain",0,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q3","Disagree",-1,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q4","Disagree",-1,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q5","Agree",1,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q6","Agree",1,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q7","Disagree",-1,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q8","Uncertain",0,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q9","Uncertain",0,NA,NA
+10,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Independent","Q10","Agree",1,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q1","Strongly disagree",-2,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q2","Strongly agree",2,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q3","Strongly agree",2,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q4","Strongly agree",2,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q5","Strongly agree",2,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q6","Agree",1,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q7","Agree",1,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q8","Agree",1,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q9","No opinion",NA,NA,NA
+11,"25-34 years old","Male","Asian","Bachelor’s degree",2,"Independent","Q10","Strongly agree",2,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q1","Strongly disagree",-2,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q2","Disagree",-1,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q3","No opinion",NA,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q4","Strongly disagree",-2,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q5","Agree",1,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q6","Strongly agree",2,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q7","Strongly disagree",-2,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q8","Agree",1,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q9","Strongly agree",2,NA,NA
+12,"18-24 years old","Female","White or Caucasian,Other","Some college, but no degree",1,"Democrat","Q10","Strongly agree",2,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q1","Disagree",-1,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q2","Uncertain",0,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q3","Uncertain",0,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q4","Disagree",-1,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q5","Agree",1,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q6","Uncertain",0,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q7","Disagree",-1,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q8","Uncertain",0,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q9","Uncertain",0,NA,NA
+13,"45-54 years old","Male","White or Caucasian","Some college, but no degree",7,"Republican","Q10","Disagree",-1,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q1","Uncertain",0,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q2","Uncertain",0,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q3","Disagree",-1,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q4","Strongly agree",2,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q5","Strongly agree",2,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q6","Disagree",-1,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q7","Uncertain",0,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q8","Disagree",-1,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q9","Strongly disagree",-2,NA,NA
+14,"55-64 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Republican","Q10","Strongly disagree",-2,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q1","Disagree",-1,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q2","Strongly agree",2,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q3","Strongly agree",2,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q4","Uncertain",0,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q5","Uncertain",0,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q6","Strongly agree",2,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q7","Uncertain",0,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q8","Uncertain",0,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q9","Uncertain",0,NA,NA
+15,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",5,"Republican","Q10","Strongly agree",2,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q1","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q2","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q3","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q4","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q5","Uncertain",0,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q6","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q7","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q8","No opinion",NA,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q9","Agree",1,NA,NA
+16,"45-54 years old","Female","Other","Bachelor’s degree",4,"Independent","Q10","Agree",1,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q1","Uncertain",0,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q2","Strongly agree",2,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q3","Strongly agree",2,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q4","Agree",1,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q5","Agree",1,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q6","Strongly agree",2,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q7","Uncertain",0,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q8","Agree",1,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q9","Uncertain",0,NA,NA
+17,"25-34 years old","Male","White or Caucasian,Asian,Other","Some college, but no degree",3,"Republican","Q10","Strongly agree",2,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q1","Uncertain",0,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q2","Disagree",-1,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q3","Strongly agree",2,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q4","Disagree",-1,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q5","Uncertain",0,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q6","Agree",1,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q7","Disagree",-1,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q8","Uncertain",0,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q9","Agree",1,NA,NA
+18,"35-44 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q10","Strongly agree",2,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q1","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q2","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q3","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q4","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q5","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q6","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q7","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q8","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q9","Agree",1,NA,NA
+19,"18-24 years old","Female","Asian","Some college, but no degree",6,"Democrat","Q10","Agree",1,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q1","Agree",1,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q2","Strongly agree",2,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q3","Uncertain",0,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q4","Disagree",-1,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q5","Strongly agree",2,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q6","Agree",1,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q7","Strongly agree",2,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q8","Agree",1,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q9","Strongly agree",2,NA,NA
+20,"55-64 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q10","Agree",1,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q1","Uncertain",0,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q2","Agree",1,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q3","Agree",1,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q4","Strongly disagree",-2,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q5","Strongly agree",2,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q6","Disagree",-1,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q7","Disagree",-1,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q8","Agree",1,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q9","Uncertain",0,NA,NA
+21,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",7,"Democrat","Q10","Agree",1,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q1","Uncertain",0,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q2","Uncertain",0,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q3","Agree",1,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q4","Disagree",-1,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q5","No opinion",NA,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q6","Agree",1,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q7","Uncertain",0,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q8","Uncertain",0,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q9","Agree",1,NA,NA
+22,"35-44 years old","Male","Asian","Some college, but no degree",4,"Democrat","Q10","Disagree",-1,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q1","Strongly disagree",-2,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q2","Strongly agree",2,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q3","No opinion",NA,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q4","Disagree",-1,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q5","Strongly agree",2,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q6","Agree",1,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q7","Strongly agree",2,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q8","Strongly agree",2,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q9","Disagree",-1,NA,NA
+23,"55-64 years old","Female","Other","Bachelor’s degree",9,"Independent","Q10","Disagree",-1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q1","Disagree",-1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q2","Agree",1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q3","Agree",1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q4","Disagree",-1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q5","Agree",1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q6","Agree",1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q7","Agree",1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q8","Agree",1,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q9","Uncertain",0,NA,NA
+24,"25-34 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Republican","Q10","Agree",1,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q1","Uncertain",0,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q2","Agree",1,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q3","Uncertain",0,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q4","Agree",1,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q5","Agree",1,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q6","Uncertain",0,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q7","Agree",1,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q8","Uncertain",0,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q9","Agree",1,NA,NA
+25,"25-34 years old","Female","White or Caucasian","Some college, but no degree",6,"Republican","Q10","Uncertain",0,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q1","Strongly disagree",-2,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q2","Strongly agree",2,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q3","Uncertain",0,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q4","Strongly agree",2,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q5","Strongly agree",2,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q6","Agree",1,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q7","Strongly agree",2,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q8","Agree",1,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q9","Agree",1,NA,NA
+26,"25-34 years old","Male","Other","Bachelor’s degree",8,"Democrat","Q10","Strongly agree",2,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q1","Uncertain",0,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q2","Disagree",-1,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q3","Agree",1,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q4","Strongly agree",2,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q5","Strongly agree",2,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q6","Disagree",-1,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q7","Disagree",-1,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q8","Agree",1,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q9","Uncertain",0,NA,NA
+27,"65+ years old","Female","Other","Some college, but no degree",6,"Independent","Q10","Agree",1,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q1","Disagree",-1,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q2","Agree",1,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q3","Strongly agree",2,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q4","Strongly disagree",-2,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q5","Agree",1,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q6","Strongly agree",2,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q7","Disagree",-1,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q8","Uncertain",0,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q9","Agree",1,NA,NA
+28,"35-44 years old","Male","Black or African American","Bachelor’s degree",4,"Democrat","Q10","Agree",1,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q1","Uncertain",0,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q2","Agree",1,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q3","Strongly agree",2,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q4","Uncertain",0,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q5","Agree",1,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q6","Strongly agree",2,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q7","Agree",1,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q8","Uncertain",0,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q9","Strongly agree",2,NA,NA
+29,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Independent","Q10","Strongly agree",2,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q1","Uncertain",0,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q2","Strongly agree",2,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q3","Strongly agree",2,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q4","Disagree",-1,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q5","No opinion",NA,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q6","Uncertain",0,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q7","No opinion",NA,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q8","Agree",1,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q9","No opinion",NA,NA,NA
+30,"25-34 years old","Female","White or Caucasian,Black or African American","Bachelor’s degree",7,"Democrat","Q10","Disagree",-1,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q1","Agree",1,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q2","Strongly agree",2,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q3","Disagree",-1,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q4","Uncertain",0,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q5","Strongly agree",2,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q6","Uncertain",0,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q7","Disagree",-1,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q8","Agree",1,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q9","Agree",1,NA,NA
+31,"45-54 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q10","Strongly agree",2,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q1","Disagree",-1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q2","Disagree",-1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q3","Disagree",-1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q4","Strongly agree",2,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q5","Agree",1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q6","Disagree",-1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q7","Disagree",-1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q8","Agree",1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q9","Disagree",-1,NA,NA
+32,"65+ years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q10","Agree",1,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q1","Agree",1,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q2","Strongly agree",2,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q3","Agree",1,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q4","Strongly disagree",-2,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q5","Agree",1,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q6","Strongly agree",2,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q7","No opinion",NA,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q8","Uncertain",0,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q9","Strongly agree",2,NA,NA
+33,"25-34 years old","Female","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q10","Agree",1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q1","Disagree",-1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q2","Agree",1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q3","Agree",1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q4","Strongly disagree",-2,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q5","Agree",1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q6","Strongly agree",2,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q7","Uncertain",0,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q8","Agree",1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q9","Agree",1,NA,NA
+34,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q10","Strongly disagree",-2,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q1","Uncertain",0,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q2","Strongly agree",2,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q3","Strongly agree",2,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q4","Strongly disagree",-2,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q5","Agree",1,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q6","Strongly agree",2,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q7","Uncertain",0,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q8","Uncertain",0,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q9","Strongly agree",2,NA,NA
+35,"25-34 years old","Male","Asian","Bachelor’s degree",6,"Democrat","Q10","Strongly agree",2,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q1","Uncertain",0,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q2","Agree",1,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q3","Strongly agree",2,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q4","Disagree",-1,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q5","Uncertain",0,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q6","Strongly agree",2,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q7","Uncertain",0,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q8","Agree",1,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q9","Strongly agree",2,NA,NA
+36,"25-34 years old","Male","White or Caucasian","High school diploma or GED",3,"Independent","Q10","Disagree",-1,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q1","Uncertain",0,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q2","Agree",1,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q3","Strongly agree",2,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q4","Uncertain",0,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q5","Uncertain",0,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q6","Strongly agree",2,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q7","Uncertain",0,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q8","Uncertain",0,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q9","Agree",1,NA,NA
+37,"18-24 years old","Female","White or Caucasian","Some college, but no degree",3,"Democrat","Q10","Agree",1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q1","Disagree",-1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q2","Strongly disagree",-2,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q3","Agree",1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q4","Disagree",-1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q5","Agree",1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q6","Agree",1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q7","Agree",1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q8","Agree",1,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q9","Strongly agree",2,NA,NA
+38,"25-34 years old","Male","White or Caucasian,Asian","Some college, but no degree",7,"Independent","Q10","Disagree",-1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q1","Agree",1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q2","Agree",1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q3","Uncertain",0,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q4","Uncertain",0,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q5","Uncertain",0,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q6","Agree",1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q7","Agree",1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q8","Agree",1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q9","Agree",1,NA,NA
+39,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",9,"Independent","Q10","Agree",1,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q1","Uncertain",0,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q2","Agree",1,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q3","Agree",1,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q4","Uncertain",0,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q5","Agree",1,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q6","Strongly agree",2,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q7","No opinion",NA,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q8","Uncertain",0,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q9","Uncertain",0,NA,NA
+40,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q10","Disagree",-1,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q1","Uncertain",0,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q2","Disagree",-1,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q3","Agree",1,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q4","Uncertain",0,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q5","Uncertain",0,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q6","Disagree",-1,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q7","Uncertain",0,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q8","Agree",1,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q9","Uncertain",0,NA,NA
+41,"25-34 years old","Male","Black or African American","Some college, but no degree",7,"Independent","Q10","Disagree",-1,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q1","Agree",1,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q2","Agree",1,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q3","Strongly agree",2,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q4","Uncertain",0,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q5","Uncertain",0,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q6","Strongly agree",2,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q7","No opinion",NA,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q8","Strongly agree",2,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q9","Agree",1,NA,NA
+42,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Independent","Q10","No opinion",NA,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q1","Uncertain",0,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q2","Agree",1,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q3","Uncertain",0,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q4","Disagree",-1,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q5","Agree",1,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q6","Strongly agree",2,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q7","Uncertain",0,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q8","No opinion",NA,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q9","Disagree",-1,NA,NA
+43,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",3,"Democrat","Q10","Agree",1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q1","Uncertain",0,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q2","Agree",1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q3","Agree",1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q4","Disagree",-1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q5","Agree",1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q6","Disagree",-1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q7","Disagree",-1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q8","Uncertain",0,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q9","Agree",1,NA,NA
+44,"35-44 years old","Male","White or Caucasian,Black or African American","Bachelor’s degree",6,"Independent","Q10","Strongly agree",2,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q1","Uncertain",0,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q2","Disagree",-1,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q3","Uncertain",0,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q4","Agree",1,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q5","Uncertain",0,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q6","Disagree",-1,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q7","Agree",1,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q8","Uncertain",0,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q9","Disagree",-1,NA,NA
+45,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",4,"Independent","Q10","Uncertain",0,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q1","Disagree",-1,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q2","Disagree",-1,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q3","Uncertain",0,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q4","Disagree",-1,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q5","Strongly agree",2,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q6","Agree",1,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q7","Uncertain",0,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q8","Uncertain",0,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q9","Disagree",-1,NA,NA
+46,"35-44 years old","Male","White or Caucasian","Some college, but no degree",6,"Democrat","Q10","Agree",1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q1","Uncertain",0,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q2","Agree",1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q3","Strongly agree",2,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q4","Disagree",-1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q5","Uncertain",0,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q6","Agree",1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q7","Agree",1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q8","Agree",1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q9","Agree",1,NA,NA
+47,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",2,"Democrat","Q10","Strongly disagree",-2,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q1","Disagree",-1,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q2","Uncertain",0,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q3","Agree",1,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q4","Agree",1,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q5","No opinion",NA,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q6","Uncertain",0,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q7","No opinion",NA,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q8","Uncertain",0,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q9","Disagree",-1,NA,NA
+48,"45-54 years old","Male","Asian","Bachelor’s degree",6,"Independent","Q10","Uncertain",0,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q1","Disagree",-1,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q2","Strongly agree",2,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q3","Strongly agree",2,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q4","Strongly disagree",-2,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q5","Strongly agree",2,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q6","Strongly agree",2,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q7","Disagree",-1,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q8","Agree",1,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q9","Strongly agree",2,NA,NA
+49,"35-44 years old","Male","White or Caucasian","High school diploma or GED",7,"Democrat","Q10","Agree",1,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q1","Disagree",-1,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q2","Agree",1,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q3","Strongly agree",2,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q4","Uncertain",0,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q5","Strongly agree",2,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q6","Strongly agree",2,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q7","Agree",1,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q8","No opinion",NA,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q9","Uncertain",0,NA,NA
+50,"18-24 years old","Female","White or Caucasian","High school diploma or GED",6,"Democrat","Q10","Agree",1,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q1","Strongly agree",2,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q2","Uncertain",0,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q3","Agree",1,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q4","Uncertain",0,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q5","Agree",1,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q6","Agree",1,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q7","Uncertain",0,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q8","Uncertain",0,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q9","Agree",1,NA,NA
+51,"45-54 years old","Male","Black or African American","Associates or technical degree",3,"Democrat","Q10","Agree",1,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q1","Uncertain",0,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q2","Strongly agree",2,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q3","Uncertain",0,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q4","Strongly disagree",-2,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q5","No opinion",NA,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q6","Uncertain",0,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q7","Uncertain",0,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q8","Uncertain",0,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q9","Uncertain",0,NA,NA
+52,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q10","Strongly agree",2,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q1","Uncertain",0,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q2","Strongly agree",2,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q3","Strongly agree",2,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q4","Strongly disagree",-2,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q5","Agree",1,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q6","Strongly agree",2,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q7","No opinion",NA,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q8","No opinion",NA,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q9","Agree",1,NA,NA
+53,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q10","Uncertain",0,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q1","Disagree",-1,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q2","Uncertain",0,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q3","Agree",1,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q4","Disagree",-1,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q5","Agree",1,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q6","Agree",1,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q7","Agree",1,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q8","Uncertain",0,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q9","Uncertain",0,NA,NA
+54,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",7,"Democrat","Q10","Agree",1,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q1","Agree",1,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q2","Agree",1,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q3","Agree",1,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q4","Disagree",-1,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q5","Strongly agree",2,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q6","Strongly agree",2,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q7","Uncertain",0,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q8","Uncertain",0,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q9","Uncertain",0,NA,NA
+55,"35-44 years old","Female","White or Caucasian","Some college, but no degree",3,"Independent","Q10","Strongly agree",2,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q1","Disagree",-1,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q2","Disagree",-1,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q3","Agree",1,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q4","Uncertain",0,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q5","Agree",1,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q6","Strongly agree",2,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q7","Agree",1,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q8","Uncertain",0,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q9","Disagree",-1,NA,NA
+56,"25-34 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Republican","Q10","Agree",1,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q1","Uncertain",0,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q2","Strongly agree",2,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q3","Agree",1,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q4","Uncertain",0,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q5","Strongly agree",2,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q6","Agree",1,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q7","Agree",1,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q8","Agree",1,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q9","Agree",1,NA,NA
+57,"35-44 years old","Male","Black or African American","Associates or technical degree",7,"Something else","Q10","No opinion",NA,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q1","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q2","Strongly disagree",-2,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q3","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q4","Strongly disagree",-2,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q5","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q6","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q7","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q8","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q9","Uncertain",0,NA,NA
+58,"55-64 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",6,"Independent","Q10","Strongly disagree",-2,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q1","Strongly disagree",-2,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q2","No opinion",NA,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q3","Strongly agree",2,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q4","Agree",1,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q5","Agree",1,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q6","Strongly agree",2,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q7","Disagree",-1,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q8","Uncertain",0,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q9","Strongly agree",2,NA,NA
+59,"35-44 years old","Male","Asian","Some college, but no degree",6,"Democrat","Q10","Strongly agree",2,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q1","Disagree",-1,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q2","Agree",1,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q3","Agree",1,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q4","Disagree",-1,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q5","Disagree",-1,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q6","Strongly agree",2,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q7","Strongly agree",2,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q8","Strongly agree",2,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q9","Agree",1,NA,NA
+60,"35-44 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q10","Strongly agree",2,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q1","Uncertain",0,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q2","Disagree",-1,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q3","Uncertain",0,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q4","Disagree",-1,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q5","Agree",1,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q6","Strongly agree",2,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q7","Uncertain",0,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q8","Uncertain",0,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q9","Strongly agree",2,NA,NA
+61,"35-44 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q10","Strongly disagree",-2,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q1","Uncertain",0,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q2","Strongly agree",2,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q3","Uncertain",0,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q4","Agree",1,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q5","Uncertain",0,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q6","Uncertain",0,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q7","Disagree",-1,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q8","Agree",1,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q9","Uncertain",0,NA,NA
+62,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",5,"Democrat","Q10","Disagree",-1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q1","Disagree",-1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q2","Uncertain",0,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q3","Agree",1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q4","Agree",1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q5","Disagree",-1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q6","Agree",1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q7","Strongly agree",2,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q8","Agree",1,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q9","Strongly agree",2,NA,NA
+63,"55-64 years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q10","Strongly agree",2,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q1","Agree",1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q2","Agree",1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q3","Agree",1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q4","Strongly disagree",-2,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q5","Agree",1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q6","Disagree",-1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q7","Disagree",-1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q8","Agree",1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q9","Agree",1,NA,NA
+64,"65+ years old","Male","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q10","Strongly disagree",-2,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q1","Disagree",-1,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q2","Disagree",-1,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q3","Uncertain",0,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q4","Strongly agree",2,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q5","Agree",1,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q6","Agree",1,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q7","Agree",1,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q8","Agree",1,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q9","Uncertain",0,NA,NA
+65,"25-34 years old","Male","White or Caucasian","Bachelor’s degree",7,"Republican","Q10","Agree",1,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q1","Disagree",-1,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q2","Agree",1,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q3","Uncertain",0,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q4","Disagree",-1,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q5","Uncertain",0,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q6","Agree",1,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q7","Uncertain",0,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q8","Uncertain",0,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q9","Agree",1,NA,NA
+66,"35-44 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q10","Disagree",-1,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q1","Uncertain",0,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q2","Strongly agree",2,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q3","Strongly agree",2,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q4","Disagree",-1,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q5","Strongly agree",2,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q6","Agree",1,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q7","Uncertain",0,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q8","Uncertain",0,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q9","Strongly agree",2,NA,NA
+67,"45-54 years old","Male","Asian","Bachelor’s degree",8,"Democrat","Q10","Agree",1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q1","Agree",1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q2","Agree",1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q3","Agree",1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q4","Disagree",-1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q5","No opinion",NA,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q6","Uncertain",0,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q7","Disagree",-1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q8","Agree",1,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q9","Uncertain",0,NA,NA
+68,"Under 18","Male","Black or African American","Bachelor’s degree",7,"Independent","Q10","Strongly agree",2,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q1","Agree",1,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q2","Uncertain",0,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q3","Strongly agree",2,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q4","Agree",1,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q5","No opinion",NA,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q6","Strongly agree",2,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q7","Uncertain",0,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q8","Agree",1,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q9","Agree",1,NA,NA
+69,"18-24 years old","Female","Black or African American","Some college, but no degree",2,"Something else","Q10","Disagree",-1,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q1","Agree",1,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q2","Strongly agree",2,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q3","Strongly agree",2,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q4","Strongly disagree",-2,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q5","Uncertain",0,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q6","Strongly agree",2,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q7","Uncertain",0,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q8","Agree",1,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q9","Uncertain",0,NA,NA
+70,"25-34 years old","Female","White or Caucasian,Asian","Bachelor’s degree",6,"Independent","Q10","Disagree",-1,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q1","Uncertain",0,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q2","Strongly agree",2,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q3","Uncertain",0,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q4","Uncertain",0,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q5","Agree",1,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q6","Uncertain",0,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q7","Uncertain",0,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q8","Agree",1,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q9","Uncertain",0,NA,NA
+71,"65+ years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",4,"Republican","Q10","Agree",1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q1","Agree",1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q2","Strongly disagree",-2,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q3","Strongly agree",2,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q4","Disagree",-1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q5","Uncertain",0,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q6","Disagree",-1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q7","Disagree",-1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q8","Agree",1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q9","Agree",1,NA,NA
+72,"35-44 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",5,"Democrat","Q10","Uncertain",0,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q1","Strongly disagree",-2,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q2","Strongly agree",2,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q3","Agree",1,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q4","Agree",1,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q5","Uncertain",0,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q6","Uncertain",0,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q7","Uncertain",0,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q8","Agree",1,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q9","Strongly agree",2,NA,NA
+73,"18-24 years old","Female","White or Caucasian","Some college, but no degree",1,"Something else","Q10","Strongly disagree",-2,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q1","Uncertain",0,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q2","Uncertain",0,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q3","Uncertain",0,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q4","Agree",1,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q5","Strongly agree",2,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q6","Agree",1,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q7","Disagree",-1,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q8","Disagree",-1,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q9","Strongly agree",2,NA,NA
+74,"45-54 years old","Female","American Indian/Native American or Alaska Native","Bachelor’s degree",5,"Democrat","Q10","Uncertain",0,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q1","Strongly agree",2,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q2","Strongly disagree",-2,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q3","Strongly agree",2,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q4","No opinion",NA,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q5","Agree",1,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q6","Disagree",-1,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q7","No opinion",NA,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q8","Agree",1,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q9","Strongly disagree",-2,NA,NA
+75,"45-54 years old","Male","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Democrat","Q10","Disagree",-1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q1","Uncertain",0,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q2","Disagree",-1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q3","Disagree",-1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q4","Agree",1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q5","Strongly agree",2,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q6","Disagree",-1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q7","Agree",1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q8","Strongly agree",2,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q9","Disagree",-1,NA,NA
+76,"45-54 years old","Male","White or Caucasian","Bachelor’s degree",8,"Republican","Q10","Disagree",-1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q1","Disagree",-1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q2","Agree",1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q3","Uncertain",0,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q4","Strongly agree",2,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q5","Agree",1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q6","Agree",1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q7","Agree",1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q8","Agree",1,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q9","Strongly disagree",-2,NA,NA
+77,"35-44 years old","Female","White or Caucasian","Some college, but no degree",5,"Republican","Q10","Disagree",-1,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q1","Disagree",-1,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q2","Uncertain",0,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q3","Agree",1,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q4","Strongly disagree",-2,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q5","Uncertain",0,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q6","Uncertain",0,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q7","Uncertain",0,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q8","Agree",1,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q9","Agree",1,NA,NA
+78,"25-34 years old","Female","Other","Some college, but no degree",3,"Democrat","Q10","Disagree",-1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q1","Agree",1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q2","Disagree",-1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q3","Disagree",-1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q4","Disagree",-1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q5","Agree",1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q6","Agree",1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q7","Agree",1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q8","Agree",1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q9","Agree",1,NA,NA
+79,"25-34 years old","Male","Black or African American","Some college, but no degree",5,"Democrat","Q10","Strongly disagree",-2,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q1","No opinion",NA,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q2","Disagree",-1,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q3","Agree",1,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q4","Strongly agree",2,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q5","No opinion",NA,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q6","Disagree",-1,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q7","No opinion",NA,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q8","Agree",1,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q9","No opinion",NA,NA,NA
+80,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",7,"Republican","Q10","Uncertain",0,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q1","Strongly agree",2,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q2","Agree",1,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q3","Strongly agree",2,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q4","Disagree",-1,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q5","Agree",1,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q6","Strongly agree",2,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q7","Strongly disagree",-2,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q8","Agree",1,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q9","Agree",1,NA,NA
+81,"18-24 years old","Female","White or Caucasian","Some college, but no degree",6,"Democrat","Q10","Agree",1,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q1","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q2","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q3","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q4","Strongly disagree",-2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q5","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q6","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q7","Uncertain",0,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q8","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q9","Strongly agree",2,NA,NA
+82,"25-34 years old","Male","White or Caucasian","Some college, but no degree",8,"Democrat","Q10","Strongly agree",2,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q1","Disagree",-1,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q2","Strongly agree",2,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q3","Strongly agree",2,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q4","Strongly disagree",-2,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q5","Agree",1,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q6","Strongly agree",2,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q7","Agree",1,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q8","Agree",1,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q9","Strongly agree",2,NA,NA
+83,"25-34 years old","Male","White or Caucasian","High school diploma or GED",5,"Democrat","Q10","Uncertain",0,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q1","Agree",1,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q2","Uncertain",0,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q3","Strongly agree",2,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q4","Disagree",-1,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q5","Agree",1,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q6","Uncertain",0,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q7","No opinion",NA,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q8","No opinion",NA,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q9","Agree",1,NA,NA
+84,"25-34 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q10","Strongly agree",2,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q1","Agree",1,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q2","Uncertain",0,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q3","Agree",1,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q4","Disagree",-1,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q5","Uncertain",0,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q6","Agree",1,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q7","Agree",1,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q8","Agree",1,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q9","Strongly agree",2,NA,NA
+85,"Prefer not to say","Prefer not to say","Prefer not to say","Prefer not to say",4,"Prefer not to say","Q10","Agree",1,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q1","Agree",1,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q2","Strongly disagree",-2,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q3","Strongly disagree",-2,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q4","Strongly agree",2,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q5","Agree",1,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q6","Disagree",-1,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q7","Uncertain",0,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q8","Agree",1,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q9","Uncertain",0,NA,NA
+86,"25-34 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",7,"Independent","Q10","Disagree",-1,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q1","Uncertain",0,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q2","Disagree",-1,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q3","Uncertain",0,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q4","Strongly agree",2,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q5","Agree",1,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q6","Disagree",-1,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q7","Uncertain",0,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q8","Uncertain",0,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q9","Uncertain",0,NA,NA
+87,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Republican","Q10","Agree",1,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q1","Uncertain",0,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q2","Agree",1,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q3","Disagree",-1,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q4","Agree",1,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q5","Agree",1,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q6","Strongly agree",2,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q7","Uncertain",0,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q8","Agree",1,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q9","Strongly agree",2,NA,NA
+88,"45-54 years old","Female","Asian","Bachelor’s degree",6,"Democrat","Q10","Strongly agree",2,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q1","Uncertain",0,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q2","Agree",1,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q3","Uncertain",0,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q4","Disagree",-1,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q5","Uncertain",0,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q6","Agree",1,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q7","Agree",1,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q8","Uncertain",0,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q9","Uncertain",0,NA,NA
+89,"18-24 years old","Female","White or Caucasian","Bachelor’s degree",4,"Independent","Q10","Agree",1,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q1","Strongly disagree",-2,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q2","Disagree",-1,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q3","Strongly agree",2,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q4","Strongly disagree",-2,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q5","Strongly agree",2,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q6","Strongly agree",2,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q7","Uncertain",0,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q8","Uncertain",0,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q9","Strongly agree",2,NA,NA
+90,"25-34 years old","Female","Asian","Bachelor’s degree",5,"Democrat","Q10","Uncertain",0,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q1","Uncertain",0,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q2","Uncertain",0,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q3","Agree",1,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q4","Disagree",-1,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q5","Strongly agree",2,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q6","Agree",1,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q7","Uncertain",0,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q8","Agree",1,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q9","Agree",1,NA,NA
+91,"25-34 years old","Male","Black or African American","Associates or technical degree",8,"Independent","Q10","Agree",1,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q1","Strongly agree",2,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q2","Strongly disagree",-2,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q3","Strongly agree",2,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q4","Agree",1,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q5","Strongly agree",2,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q6","Disagree",-1,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q7","Agree",1,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q8","Strongly agree",2,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q9","Strongly agree",2,NA,NA
+92,"35-44 years old","Male","Asian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",8,"Independent","Q10","Agree",1,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q1","Agree",1,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q2","Agree",1,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q3","Agree",1,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q4","Disagree",-1,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q5","Agree",1,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q6","Uncertain",0,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q7","No opinion",NA,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q8","Uncertain",0,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q9","Uncertain",0,NA,NA
+93,"18-24 years old","Male","White or Caucasian","Some college, but no degree",6,"Independent","Q10","Agree",1,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q1","Uncertain",0,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q2","Disagree",-1,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q3","Strongly agree",2,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q4","Agree",1,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q5","Agree",1,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q6","Strongly agree",2,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q7","Disagree",-1,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q8","Uncertain",0,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q9","Agree",1,NA,NA
+94,"45-54 years old","Male","White or Caucasian","Associates or technical degree",3,"Independent","Q10","Disagree",-1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q1","Strongly agree",2,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q2","Disagree",-1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q3","Agree",1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q4","Agree",1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q5","Agree",1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q6","Disagree",-1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q7","Agree",1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q8","Disagree",-1,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q9","Uncertain",0,NA,NA
+95,"18-24 years old","Male","Black or African American","Some college, but no degree",7,"Republican","Q10","Strongly agree",2,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q1","Strongly disagree",-2,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q2","Agree",1,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q3","Agree",1,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q4","Agree",1,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q5","Strongly agree",2,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q6","Agree",1,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q7","Uncertain",0,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q8","Uncertain",0,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q9","Agree",1,NA,NA
+96,"45-54 years old","Female","White or Caucasian","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",1,"Democrat","Q10","Uncertain",0,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q1","Uncertain",0,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q2","Uncertain",0,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q3","Agree",1,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q4","Uncertain",0,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q5","Strongly agree",2,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q6","Agree",1,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q7","Uncertain",0,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q8","Uncertain",0,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q9","Agree",1,NA,NA
+97,"18-24 years old","Female","Black or African American","Bachelor’s degree",NA,"Democrat","Q10","Disagree",-1,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q1","Uncertain",0,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q2","Agree",1,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q3","Agree",1,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q4","Disagree",-1,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q5","Strongly agree",2,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q6","Strongly disagree",-2,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q7","Agree",1,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q8","Uncertain",0,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q9","Disagree",-1,NA,NA
+98,"45-54 years old","Female","White or Caucasian","Bachelor’s degree",4,"Democrat","Q10","Strongly disagree",-2,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q1","Uncertain",0,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q2","Strongly disagree",-2,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q3","Uncertain",0,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q4","Agree",1,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q5","Uncertain",0,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q6","Disagree",-1,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q7","Disagree",-1,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q8","Strongly agree",2,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q9","Disagree",-1,NA,NA
+99,"35-44 years old","Female","White or Caucasian","Associates or technical degree",4,"Republican","Q10","Disagree",-1,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q1","Disagree",-1,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q2","Agree",1,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q3","Agree",1,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q4","Uncertain",0,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q5","Uncertain",0,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q6","Agree",1,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q7","Agree",1,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q8","Uncertain",0,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q9","Uncertain",0,NA,NA
+100,"55-64 years old","Female","Black or African American","Graduate or professional degree (MA, MS, MBA, PhD, JD, MD, DDS etc.)",9,"Democrat","Q10","Strongly disagree",-2,NA,NA

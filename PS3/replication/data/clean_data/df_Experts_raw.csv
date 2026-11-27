@@ -1,0 +1,427 @@
+"Expert","Question","Response Expert Num","Response Expert","Confidence"
+"Acemoglu","Q1",0,"Uncertain",6
+"Altonji","Q1",1,"Agree",3
+"Auerbach","Q1",0,"Uncertain",3
+"Autor","Q1",0,"Uncertain",6
+"Banerjee","Q1",0,"Uncertain",4
+"Bertrand","Q1",1,"Agree",3
+"Brunnermeier","Q1",1,"Agree",8
+"Chetty","Q1",NA,"Did Not Answer",NA
+"Chevalier","Q1",1,"Agree",2
+"Cutler","Q1",1,"Agree",5
+"Deaton","Q1",1,"Agree",6
+"Duffie","Q1",1,"Agree",1
+"Edlin","Q1",1,"Agree",6
+"Eichengreen","Q1",1,"Agree",5
+"Einav","Q1",1,"Agree",1
+"Fair","Q1",0,"Uncertain",5
+"Finkelstein","Q1",NA,"Did Not Answer",NA
+"Goldberg","Q1",0,"Uncertain",7
+"Greenstone","Q1",0,"Uncertain",3
+"Hall","Q1",0,"Uncertain",4
+"Hart","Q1",0,"Uncertain",5
+"Holmstrom","Q1",1,"Agree",4
+"Hoxby","Q1",0,"Uncertain",10
+"Hoynes","Q1",0,"Uncertain",5
+"Judd","Q1",1,"Agree",6
+"Kaplan","Q1",0,"Uncertain",4
+"Kashyap","Q1",0,"Uncertain",2
+"Klenow","Q1",0,"Uncertain",5
+"Levin","Q1",1,"Agree",4
+"Maskin","Q1",0,"Uncertain",4
+"Nordhaus","Q1",-1,"Disagree",7
+"Obstfeld","Q1",0,"Uncertain",3
+"Saez","Q1",0,"Uncertain",4
+"Samuelson","Q1",1,"Agree",8
+"Scheinkman","Q1",1,"Agree",5
+"Schmalensee","Q1",0,"Uncertain",6
+"Shapiro","Q1",1,"Agree",3
+"Shimer","Q1",1,"Agree",4
+"Stock","Q1",NA,"Did Not Answer",NA
+"Thaler","Q1",0,"Uncertain",1
+"Udry","Q1",1,"Agree",5
+"Acemoglu","Q2",1,"Agree",4
+"Altonji","Q2",0,"Uncertain",3
+"Auerbach","Q2",0,"Uncertain",3
+"Autor","Q2",0,"Uncertain",5
+"Baicker","Q2",0,"Uncertain",3
+"Banerjee","Q2",1,"Agree",6
+"Bertrand","Q2",1,"Agree",1
+"Brunnermeier","Q2",0,"Uncertain",7
+"Chetty","Q2",NA,"Did Not Answer",NA
+"Chevalier","Q2",-1,"Disagree",5
+"Cutler","Q2",0,"Uncertain",5
+"Deaton","Q2",2,"Strongly Agree",6
+"Duffie","Q2",1,"Agree",2
+"Edlin","Q2",0,"Uncertain",5
+"Eichengreen","Q2",1,"Agree",1
+"Einav","Q2",0,"Uncertain",1
+"Fair","Q2",0,"Uncertain",5
+"Finkelstein","Q2",NA,"Did Not Answer",NA
+"Goldberg","Q2",-1,"Disagree",6
+"Goolsbee","Q2",0,"Uncertain",1
+"Greenstone","Q2",0,"Uncertain",1
+"Hall","Q2",0,"Uncertain",1
+"Hart","Q2",1,"Agree",7
+"Holmstrom","Q2",1,"Agree",4
+"Hoxby","Q2",2,"Strongly Agree",9
+"Hoynes","Q2",0,"Uncertain",8
+"Judd","Q2",-1,"Disagree",7
+"Kaplan","Q2",-2,"Strongly Disagree",4
+"Kashyap","Q2",1,"Agree",3
+"Klenow","Q2",0,"Uncertain",3
+"Levin","Q2",0,"Uncertain",5
+"Maskin","Q2",1,"Agree",4
+"Nordhaus","Q2",-1,"Disagree",6
+"Obstfeld","Q2",1,"Agree",4
+"Saez","Q2",1,"Agree",6
+"Samuelson","Q2",1,"Agree",8
+"Scheinkman","Q2",NA,"Did Not Answer",NA
+"Schmalensee","Q2",1,"Agree",5
+"Shapiro","Q2",2,"Strongly Agree",8
+"Shimer","Q2",-2,"Strongly Disagree",8
+"Stock","Q2",NA,"Did Not Answer",NA
+"Thaler","Q2",-2,"Strongly Disagree",1
+"Udry","Q2",NA,"Did Not Answer",NA
+"Acemoglu","Q3",0,"Uncertain",3
+"Altonji","Q3",-1,"Disagree",7
+"Auerbach","Q3",-2,"Strongly Disagree",9
+"Autor","Q3",-1,"Disagree",6
+"Baicker","Q3",-1,"Disagree",3
+"Banerjee","Q3",NA,"Did Not Answer",NA
+"Bertrand","Q3",1,"Agree",3
+"Brunnermeier","Q3",NA,"Did Not Answer",NA
+"Chetty","Q3",NA,"Did Not Answer",NA
+"Chevalier","Q3",-1,"Disagree",9
+"Cutler","Q3",-1,"Disagree",1
+"Deaton","Q3",0,"Uncertain",7
+"Duffie","Q3",1,"Agree",3
+"Edlin","Q3",NA,"Did Not Answer",NA
+"Eichengreen","Q3",0,"Uncertain",5
+"Einav","Q3",-1,"Disagree",1
+"Fair","Q3",-1,"Disagree",5
+"Finkelstein","Q3",NA,"Did Not Answer",NA
+"Goldberg","Q3",0,"Uncertain",6
+"Goolsbee","Q3",-2,"Strongly Disagree",9
+"Greenstone","Q3",-1,"Disagree",5
+"Hall","Q3",-2,"Strongly Disagree",8
+"Hart","Q3",-1,"Disagree",8
+"Holmstrom","Q3",-1,"Disagree",5
+"Hoxby","Q3",-1,"Disagree",10
+"Hoynes","Q3",NA,"No Opinion",NA
+"Judd","Q3",-2,"Strongly Disagree",7
+"Kaplan","Q3",-2,"Strongly Disagree",8
+"Kashyap","Q3",-1,"Disagree",5
+"Klenow","Q3",-2,"Strongly Disagree",3
+"Levin","Q3",-2,"Strongly Disagree",5
+"Maskin","Q3",-1,"Disagree",7
+"Nordhaus","Q3",-2,"Strongly Disagree",9
+"Obstfeld","Q3",-1,"Disagree",4
+"Saez","Q3",NA,"Did Not Answer",NA
+"Samuelson","Q3",-1,"Disagree",6
+"Scheinkman","Q3",NA,"Did Not Answer",NA
+"Schmalensee","Q3",-2,"Strongly Disagree",8
+"Shapiro","Q3",-1,"Disagree",8
+"Shimer","Q3",-1,"Disagree",8
+"Stock","Q3",-1,"Disagree",4
+"Thaler","Q3",-1,"Disagree",5
+"Udry","Q3",0,"Uncertain",5
+"Acemoglu","Q4",0,"Uncertain",5
+"Altonji","Q4",NA,"Did Not Answer",NA
+"Auerbach","Q4",0,"Uncertain",3
+"Autor","Q4",-1,"Disagree",6
+"Baicker","Q4",NA,"Did Not Answer",NA
+"Banerjee","Q4",-1,"Disagree",6
+"Bertrand","Q4",0,"Uncertain",3
+"Brunnermeier","Q4",0,"Uncertain",8
+"Chetty","Q4",NA,"Did Not Answer",NA
+"Chevalier","Q4",-1,"Disagree",6
+"Cutler","Q4",0,"Uncertain",5
+"Deaton","Q4",0,"Uncertain",7
+"Duffie","Q4",-1,"Disagree",3
+"Edlin","Q4",-1,"Disagree",1
+"Eichengreen","Q4",-1,"Disagree",10
+"Einav","Q4",0,"Uncertain",1
+"Fair","Q4",0,"Uncertain",5
+"Finkelstein","Q4",-1,"Disagree",4
+"Goldberg","Q4",NA,"Did Not Answer",NA
+"Goolsbee","Q4",0,"Uncertain",6
+"Greenstone","Q4",0,"Uncertain",4
+"Hall","Q4",-1,"Disagree",3
+"Hart","Q4",-1,"Disagree",5
+"Holmstrom","Q4",0,"Uncertain",5
+"Hoxby","Q4",NA,"Did Not Answer",NA
+"Hoynes","Q4",0,"Uncertain",5
+"Judd","Q4",2,"Strongly Agree",8
+"Kaplan","Q4",1,"Agree",4
+"Kashyap","Q4",0,"Uncertain",3
+"Klenow","Q4",0,"Uncertain",5
+"Levin","Q4",0,"Uncertain",4
+"Maskin","Q4",0,"Uncertain",4
+"Nordhaus","Q4",1,"Agree",8
+"Obstfeld","Q4",-1,"Disagree",5
+"Saez","Q4",-1,"Disagree",6
+"Samuelson","Q4",1,"Agree",6
+"Scheinkman","Q4",-1,"Disagree",6
+"Schmalensee","Q4",0,"Uncertain",4
+"Shapiro","Q4",-2,"Strongly Disagree",8
+"Shimer","Q4",1,"Agree",3
+"Stock","Q4",-1,"Disagree",7
+"Thaler","Q4",0,"Uncertain",10
+"Udry","Q4",-1,"Disagree",1
+"Acemoglu","Q5",1,"Agree",3
+"Altonji","Q5",2,"Strongly Agree",8
+"Auerbach","Q5",1,"Agree",5
+"Autor","Q5",1,"Agree",8
+"Baicker","Q5",NA,"Did Not Answer",NA
+"Banerjee","Q5",NA,"Did Not Answer",NA
+"Bertrand","Q5",1,"Agree",2
+"Brunnermeier","Q5",2,"Strongly Agree",7
+"Chetty","Q5",NA,"Did Not Answer",NA
+"Chevalier","Q5",NA,"Did Not Answer",NA
+"Cutler","Q5",2,"Strongly Agree",4
+"Deaton","Q5",1,"Agree",6
+"Duffie","Q5",2,"Strongly Agree",2
+"Edlin","Q5",2,"Strongly Agree",8
+"Eichengreen","Q5",1,"Agree",5
+"Einav","Q5",1,"Agree",1
+"Fair","Q5",1,"Agree",5
+"Finkelstein","Q5",NA,"Did Not Answer",NA
+"Goldberg","Q5",1,"Agree",7
+"Goolsbee","Q5",0,"Uncertain",5
+"Greenstone","Q5",1,"Agree",6
+"Hall","Q5",0,"Uncertain",3
+"Hart","Q5",2,"Strongly Agree",7
+"Holmstrom","Q5",1,"Agree",5
+"Hoxby","Q5",NA,"Did Not Answer",NA
+"Hoynes","Q5",1,"Agree",5
+"Judd","Q5",2,"Strongly Agree",8
+"Kaplan","Q5",1,"Agree",3
+"Kashyap","Q5",1,"Agree",3
+"Klenow","Q5",1,"Agree",3
+"Levin","Q5",1,"Agree",5
+"Maskin","Q5",1,"Agree",7
+"Nordhaus","Q5",1,"Agree",5
+"Obstfeld","Q5",1,"Agree",1
+"Saez","Q5",1,"Agree",5
+"Samuelson","Q5",1,"Agree",6
+"Scheinkman","Q5",2,"Strongly Agree",7
+"Schmalensee","Q5",1,"Agree",3
+"Shapiro","Q5",2,"Strongly Agree",8
+"Shimer","Q5",0,"Uncertain",5
+"Stock","Q5",NA,"Did Not Answer",NA
+"Thaler","Q5",1,"Agree",3
+"Udry","Q5",NA,"Did Not Answer",NA
+"Acemoglu","Q6",0,"Uncertain",3
+"Altonji","Q6",-1,"Disagree",8
+"Auerbach","Q6",-1,"Disagree",7
+"Autor","Q6",-1,"Disagree",7
+"Baicker","Q6",NA,"Did Not Answer",NA
+"Banerjee","Q6",1,"Agree",7
+"Bertrand","Q6",0,"Uncertain",1
+"Brunnermeier","Q6",0,"Uncertain",3
+"Chetty","Q6",NA,"Did Not Answer",NA
+"Chevalier","Q6",0,"Uncertain",7
+"Cutler","Q6",-1,"Disagree",4
+"Deaton","Q6",1,"Agree",8
+"Duffie","Q6",0,"Uncertain",2
+"Edlin","Q6",-2,"Strongly Disagree",7
+"Eichengreen","Q6",-1,"Disagree",5
+"Einav","Q6",-1,"Disagree",3
+"Fair","Q6",-1,"Disagree",5
+"Finkelstein","Q6",-1,"Disagree",2
+"Goldberg","Q6",-1,"Disagree",9
+"Goolsbee","Q6",0,"Uncertain",5
+"Greenstone","Q6",-1,"Disagree",3
+"Hall","Q6",-1,"Disagree",7
+"Hart","Q6",-1,"Disagree",7
+"Holmstrom","Q6",2,"Strongly Agree",6
+"Hoxby","Q6",-2,"Strongly Disagree",10
+"Hoynes","Q6",NA,"No Opinion",NA
+"Judd","Q6",-1,"Disagree",7
+"Kaplan","Q6",-2,"Strongly Disagree",9
+"Kashyap","Q6",-2,"Strongly Disagree",9
+"Klenow","Q6",-1,"Disagree",5
+"Levin","Q6",-1,"Disagree",6
+"Maskin","Q6",-1,"Disagree",5
+"Nordhaus","Q6",-1,"Disagree",8
+"Obstfeld","Q6",0,"Uncertain",6
+"Saez","Q6",-1,"Disagree",3
+"Samuelson","Q6",0,"Uncertain",1
+"Scheinkman","Q6",-1,"Disagree",8
+"Schmalensee","Q6",-2,"Strongly Disagree",9
+"Shapiro","Q6",-2,"Strongly Disagree",8
+"Shimer","Q6",-2,"Strongly Disagree",8
+"Stock","Q6",-1,"Disagree",4
+"Thaler","Q6",-1,"Disagree",1
+"Udry","Q6",-1,"Disagree",3
+"Acemoglu","Q7",0,"Uncertain",3
+"Altonji","Q7",NA,"Did Not Answer",NA
+"Auerbach","Q7",-1,"Disagree",3
+"Autor","Q7",NA,"No Opinion",NA
+"Banerjee","Q7",0,"Uncertain",4
+"Bertrand","Q7",1,"Agree",3
+"Brunnermeier","Q7",1,"Agree",7
+"Chetty","Q7",NA,"Did Not Answer",NA
+"Chevalier","Q7",-1,"Disagree",8
+"Cutler","Q7",1,"Agree",4
+"Deaton","Q7",1,"Agree",3
+"Duffie","Q7",-2,"Strongly Disagree",10
+"Edlin","Q7",NA,"Did Not Answer",NA
+"Eichengreen","Q7",-1,"Disagree",5
+"Einav","Q7",1,"Agree",1
+"Fair","Q7",-1,"Disagree",5
+"Finkelstein","Q7",NA,"Did Not Answer",NA
+"Goldberg","Q7",0,"Uncertain",4
+"Greenstone","Q7",-1,"Disagree",5
+"Hall","Q7",-2,"Strongly Disagree",9
+"Hart","Q7",-1,"Disagree",5
+"Holmstrom","Q7",-1,"Disagree",6
+"Hoxby","Q7",NA,"Did Not Answer",NA
+"Hoynes","Q7",NA,"No Opinion",NA
+"Judd","Q7",1,"Agree",6
+"Kaplan","Q7",0,"Uncertain",3
+"Kashyap","Q7",1,"Agree",7
+"Klenow","Q7",-2,"Strongly Disagree",5
+"Levin","Q7",-1,"Disagree",4
+"Maskin","Q7",-1,"Disagree",4
+"Nordhaus","Q7",-1,"Disagree",5
+"Obstfeld","Q7",1,"Agree",3
+"Saez","Q7",NA,"Did Not Answer",NA
+"Samuelson","Q7",-1,"Disagree",6
+"Scheinkman","Q7",0,"Uncertain",7
+"Schmalensee","Q7",1,"Agree",7
+"Shapiro","Q7",0,"Uncertain",3
+"Shimer","Q7",0,"Uncertain",1
+"Stock","Q7",1,"Agree",3
+"Thaler","Q7",1,"Agree",6
+"Udry","Q7",NA,"Did Not Answer",NA
+"Acemoglu","Q8",1,"Agree",3
+"Altonji","Q8",1,"Agree",3
+"Auerbach","Q8",1,"Agree",3
+"Autor","Q8",NA,"No Opinion",NA
+"Baicker","Q8",NA,"Did Not Answer",NA
+"Banerjee","Q8",1,"Agree",5
+"Bertrand","Q8",1,"Agree",3
+"Brunnermeier","Q8",1,"Agree",9
+"Chetty","Q8",NA,"Did Not Answer",NA
+"Chevalier","Q8",0,"Uncertain",4
+"Cutler","Q8",1,"Agree",5
+"Deaton","Q8",1,"Agree",4
+"Duffie","Q8",1,"Agree",3
+"Edlin","Q8",1,"Agree",7
+"Eichengreen","Q8",1,"Agree",5
+"Einav","Q8",1,"Agree",1
+"Fair","Q8",-1,"Disagree",5
+"Finkelstein","Q8",NA,"Did Not Answer",NA
+"Goldberg","Q8",1,"Agree",5
+"Goolsbee","Q8",1,"Agree",5
+"Greenstone","Q8",0,"Uncertain",4
+"Hall","Q8",2,"Strongly Agree",9
+"Hart","Q8",0,"Uncertain",5
+"Holmstrom","Q8",0,"Uncertain",4
+"Hoxby","Q8",NA,"Did Not Answer",NA
+"Hoynes","Q8",0,"Uncertain",5
+"Judd","Q8",1,"Agree",5
+"Kaplan","Q8",0,"Uncertain",3
+"Kashyap","Q8",1,"Agree",3
+"Klenow","Q8",1,"Agree",5
+"Levin","Q8",-1,"Disagree",4
+"Maskin","Q8",1,"Agree",5
+"Nordhaus","Q8",1,"Agree",5
+"Obstfeld","Q8",0,"Uncertain",5
+"Saez","Q8",0,"Uncertain",6
+"Samuelson","Q8",1,"Agree",8
+"Scheinkman","Q8",1,"Agree",7
+"Schmalensee","Q8",NA,"Did Not Answer",NA
+"Shapiro","Q8",1,"Agree",7
+"Shimer","Q8",2,"Strongly Agree",8
+"Stock","Q8",1,"Agree",5
+"Thaler","Q8",0,"Uncertain",1
+"Udry","Q8",0,"Uncertain",4
+"Acemoglu","Q9",1,"Agree",4
+"Altonji","Q9",-1,"Disagree",5
+"Auerbach","Q9",0,"Uncertain",5
+"Autor","Q9",-1,"Disagree",7
+"Baicker","Q9",NA,"Did Not Answer",NA
+"Banerjee","Q9",2,"Strongly Agree",7
+"Bertrand","Q9",1,"Agree",2
+"Brunnermeier","Q9",1,"Agree",4
+"Chetty","Q9",NA,"Did Not Answer",NA
+"Chevalier","Q9",NA,"Did Not Answer",NA
+"Cutler","Q9",1,"Agree",3
+"Deaton","Q9",1,"Agree",6
+"Duffie","Q9",0,"Uncertain",1
+"Edlin","Q9",1,"Agree",6
+"Eichengreen","Q9",0,"Uncertain",5
+"Einav","Q9",1,"Agree",1
+"Fair","Q9",1,"Agree",5
+"Finkelstein","Q9",NA,"Did Not Answer",NA
+"Goldberg","Q9",NA,"Did Not Answer",NA
+"Goolsbee","Q9",-1,"Disagree",5
+"Greenstone","Q9",0,"Uncertain",1
+"Hall","Q9",0,"Uncertain",5
+"Hart","Q9",-1,"Disagree",7
+"Holmstrom","Q9",0,"Uncertain",5
+"Hoxby","Q9",-2,"Strongly Disagree",10
+"Hoynes","Q9",0,"Uncertain",6
+"Judd","Q9",-1,"Disagree",8
+"Kaplan","Q9",-1,"Disagree",9
+"Kashyap","Q9",0,"Uncertain",2
+"Klenow","Q9",1,"Agree",3
+"Levin","Q9",-1,"Disagree",4
+"Maskin","Q9",1,"Agree",5
+"Nordhaus","Q9",1,"Agree",9
+"Obstfeld","Q9",1,"Agree",5
+"Saez","Q9",1,"Agree",8
+"Samuelson","Q9",-1,"Disagree",6
+"Scheinkman","Q9",NA,"Did Not Answer",NA
+"Schmalensee","Q9",-2,"Strongly Disagree",7
+"Shapiro","Q9",1,"Agree",4
+"Shimer","Q9",-1,"Disagree",7
+"Stock","Q9",-1,"Disagree",8
+"Thaler","Q9",-2,"Strongly Disagree",5
+"Udry","Q9",NA,"Did Not Answer",NA
+"Acemoglu","Q10",1,"Agree",2
+"Altonji","Q10",NA,"Did Not Answer",NA
+"Auerbach","Q10",1,"Agree",3
+"Autor","Q10",NA,"No Opinion",NA
+"Baicker","Q10",0,"Uncertain",3
+"Banerjee","Q10",1,"Agree",5
+"Bertrand","Q10",1,"Agree",3
+"Brunnermeier","Q10",1,"Agree",6
+"Chetty","Q10",NA,"Did Not Answer",NA
+"Chevalier","Q10",NA,"No Opinion",NA
+"Cutler","Q10",1,"Agree",4
+"Deaton","Q10",NA,"No Opinion",NA
+"Duffie","Q10",1,"Agree",1
+"Edlin","Q10",1,"Agree",5
+"Eichengreen","Q10",0,"Uncertain",1
+"Einav","Q10",1,"Agree",1
+"Fair","Q10",1,"Agree",1
+"Finkelstein","Q10",0,"Uncertain",4
+"Goldberg","Q10",1,"Agree",6
+"Goolsbee","Q10",0,"Uncertain",1
+"Greenstone","Q10",0,"Uncertain",2
+"Hall","Q10",-1,"Disagree",3
+"Hart","Q10",1,"Agree",7
+"Holmstrom","Q10",2,"Strongly Agree",3
+"Hoxby","Q10",0,"Uncertain",10
+"Hoynes","Q10",1,"Agree",6
+"Judd","Q10",0,"Uncertain",5
+"Kaplan","Q10",0,"Uncertain",2
+"Kashyap","Q10",-1,"Disagree",3
+"Klenow","Q10",0,"Uncertain",1
+"Levin","Q10",0,"Uncertain",3
+"Maskin","Q10",1,"Agree",7
+"Nordhaus","Q10",0,"Uncertain",1
+"Obstfeld","Q10",-1,"Disagree",3
+"Saez","Q10",1,"Agree",4
+"Samuelson","Q10",1,"Agree",8
+"Scheinkman","Q10",NA,"Did Not Answer",NA
+"Schmalensee","Q10",0,"Uncertain",7
+"Shapiro","Q10",1,"Agree",7
+"Shimer","Q10",0,"Uncertain",1
+"Stock","Q10",0,"Uncertain",4
+"Thaler","Q10",-1,"Disagree",3
+"Udry","Q10",1,"Agree",6
