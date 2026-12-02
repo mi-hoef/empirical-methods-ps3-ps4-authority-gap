@@ -18,7 +18,7 @@ Die folgenden Befehle verwenden Python 3.12 und den Windows-Python-Launcher. Fü
 ```powershell
 Set-Location 'PS 4/App'
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r ../../requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
