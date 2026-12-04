@@ -1,1 +1,6 @@
 streamlit>=1.46,<2
+pandas
+numpy
+pyfixest
+plotly
+scipy
