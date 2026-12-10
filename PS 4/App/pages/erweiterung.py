@@ -1,6 +1,6 @@
 from html import escape
 import re
-from latex2mathml.converter import convert
+
 
 import streamlit as st
 
@@ -213,23 +213,7 @@ reinforcing the authors' conclusion that female economists
 do not face an authority gap.
 """,},)
 
-def render_math(text):
-    parts = re.split(r"(\$\$.*?\$\$|\$.*?\$)", text, flags=re.DOTALL)
-    result = []
 
-    for part in parts:
-        if part.startswith("$$") and part.endswith("$$"):
-            formula = convert(part[2:-2], display="block")
-            result.append(formula)
-
-        elif part.startswith("$") and part.endswith("$"):
-            formula = convert(part[1:-1])
-            result.append(formula)
-
-        else:
-            result.append(escape(part).replace("\n", "<br>"))
-
-    return "".join(result)
 
 def turn_card(state_key: str) -> None:
     st.session_state[state_key] = not st.session_state.get(state_key, False)
