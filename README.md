@@ -15,7 +15,7 @@ The replication files are located in PS3/replication/.
 
 ## Reproducing the Results
 
-Open PS3/replication/replication.Rproj in RStudio.
+In RStudio, set the working directory to PS3/replication/. 
 
 First, run source("code/data_cleaning.R") to process the raw data and save the cleaned datasets in data/clean_data/.
 
