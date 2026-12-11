@@ -33,3 +33,24 @@ The analysis produces the following files:
 The original data were obtained from the publicly available replication package of Sievertsen and Smith (2025).
 
 Original replication package: https://github.com/hhsievertsen/replication_files_authority_gap_paper
+
+## PS 4: Interactive Website
+
+The interactive website summarizes the paper, presents our replication of columns 1 and 3 of Table 2 and Figure 3, and includes three exam-style questions.
+
+Live website: [expert-opinion-gap.streamlit.app](https://expert-opinion-gap.streamlit.app/)
+
+### File Structure
+
+The Streamlit app is located in `PS 4/App/`.
+
+- `app.py`: Entry point for the Streamlit app.
+- `pages/`: Python files for Paper summary, Result presentation, and Exam questions.
+- `data/`: Dataset used by the app, copied from `PS3/replication/data/clean_data/`.
+- `design.css`: Styles for the app.
+
+The Python dependencies are listed in `requirements.txt` at the root of the repository.
+
+### Running the App
+
+For instructions on installing and running the Streamlit app locally, see PS 4/App/README.md.
