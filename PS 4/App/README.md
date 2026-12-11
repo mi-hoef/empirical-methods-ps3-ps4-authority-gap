@@ -1,19 +1,19 @@
-# PS 4 · Authority Gap
+# PS 4: Interactive Website
 
-`app.py` startet die Streamlit-App und bindet die drei Seiten aus `pages/` ein. Die Seite **Paper summary** öffnet sich beim Start. In `data/` kommen die Datensätze für die App.
+This Streamlit app summarizes the paper, presents our replication of columns 1 and 3 of Table 2 and Figure 3, and includes three exam-style questions.
 
-## Lokal starten
+## File Structure
 
-Wenn die lokale Umgebung bereits eingerichtet ist, starte die App aus dem Hauptordner des Repositorys:
+- app.py: Entry point for the Streamlit app.
+- pages/: Python files for the three website sections.
+- data/: Dataset copied from PS3/replication/data/clean_data/.
+- design.css: Styles shared by the app pages.
 
-```powershell
-Set-Location 'PS 4/App'
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
+Python dependencies are listed in requirements.txt at the root of the repository.
 
-## Umgebung auf einem neuen Rechner einrichten
+## Running the App
 
-Die folgenden Befehle verwenden Python 3.12 und den Windows-Python-Launcher. Führe sie in PowerShell im Hauptordner des Repositorys aus:
+Run the following commands in PowerShell from the root of the repository:
 
 ```powershell
 Set-Location 'PS 4/App'
@@ -22,4 +22,4 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Streamlit zeigt die lokale Adresse im Terminal an. Mit `Ctrl+C` beendest du den Server.
+Open the local URL shown in the terminal.
