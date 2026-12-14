@@ -161,56 +161,52 @@ authors' main conclusion?
 """,
         "answer": r"""
 Unobserved expert traits $z_{iq}$, such as media visibility or
-academic prestige, are omitted from the regression and may remain
-correlated with $FemX_{iq}$ after accounting for fixed effects.
+academic prestige, are omitted from the regression and remain
+correlated with $FemX_{iq}$, acting as a correlated unobservable.
 
 Applying the OVB formula yields:
 
-$$\operatorname{plim}\hat{\delta}=\delta+\gamma\beta_z$$
+$$\mathrm{E}(\hat{\delta}) = \delta + \gamma \cdot \hat{\beta}_{z,\mathrm{on}\,FemX}$$
 
-where
+$\gamma$ is the direct effect of $z_{iq}$ on the respective outcome.
+The coefficient below captures the association between the omitted
+trait and seeing a female expert:
 
-$$\beta_z=\frac{\operatorname{Cov}(\widetilde{FemX},\tilde{z})}
-{\operatorname{Var}(\widetilde{FemX})}$$
+$$\hat{\beta}_{z,\mathrm{on}\,FemX} = \frac{\operatorname{Cov}(FemX_{iq}, z_{iq})}{\operatorname{Var}(FemX_{iq})}$$
 
-The tildes indicate variables residualised with respect to the
-respondent and statement fixed effects.
+For these regressions, the covariance and variance are computed after
+accounting for respondent and statement fixed effects.
 
-$\gamma$ is the effect of the omitted trait on the respective
-outcome, and $\beta_z$ captures its association with seeing
-a female expert.
+Because female experts are assumed to have lower average visibility
+and fewer citations, $\hat{\beta}_{z,\mathrm{on}\,FemX} < 0$ in both
+regressions.
 
-Under the assumed negative association between expert gender
-and prestige:
+**Match** ($\hat{\delta} = 0.011$)
 
-$$\beta_z<0$$
+Higher visibility and prestige increase exact agreement ($\gamma > 0$).
+The bias is negative:
 
-Match:
+$$ (+) \times (-) = (-) $$
 
-Higher prestige increases exact agreement ($\gamma>0$).
+The estimate of $0.011$ understates the true positive effect $\delta$.
 
-$$ (+)\times(-)=(-) $$
+**Distance** ($\hat{\delta} = -0.025$)
 
-This implies a negative (downward) bias.
-The estimated coefficient of 0.011 understates the true
-positive effect.
+Higher visibility and prestige pull respondents' views closer to the
+expert, reducing the opinion gap ($\gamma < 0$). The bias is positive:
 
-Distance:
+$$ (-) \times (-) = (+) $$
 
-Higher prestige reduces the absolute opinion gap ($\gamma<0$).
+Since the true Distance effect is negative, the positive bias pushes
+$\hat{\delta}$ closer to zero. The estimate of $-0.025$ understates
+the magnitude of the true reduction in distance.
 
-$$ (-)\times(-)=(+) $$
+**Conclusion**
 
-This implies a positive (upward) bias.
-The estimated coefficient of -0.025 understates the magnitude
-of the true negative effect.
-
-Conclusion:
-
-Under these assumptions, both estimates are biased towards zero.
-The true persuasion effects would be larger in magnitude,
-reinforcing the authors' conclusion that female economists
-do not face an authority gap.
+The biases have opposite signs, but both pull the estimates toward zero.
+Under these assumptions, both true persuasion effects would be larger in
+magnitude, reinforcing the authors' conclusion that female economists do
+not face an authority gap.
 """,},)
 
 
